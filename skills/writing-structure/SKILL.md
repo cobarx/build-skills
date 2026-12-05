@@ -11,7 +11,11 @@ Order a document so its reader gets what they need first.
 
 A document is an output, and its reader is its user. Decide what they will do with it before
 deciding what goes in it, and the order follows. Written in the order the material was found, it
-reads as notes; written in the order the reader needs it, it reads as help.
+reads as notes; written in the order the reader needs it, it reads as help. What the author learned
+while making it is mostly noise to that reader. Kept apart, each kind of content can be found
+without wading through the others; a heading followed by a bare list leaves the reader to work out
+why they are reading it; a new paragraph is how the reader knows a new point has begun; and the
+right name for the contents often shows the right order.
 
 ## Rules
 
@@ -22,7 +26,9 @@ reads as notes; written in the order the reader needs it, it reads as help.
 
 2. **Begin with the reader's end.** Before outlining, name who will read it and what they will do
    once they have: approve the change, run the tool, write the next skill. Choose and order the
-   content from that, not from the order you found it in.[^covey][^minto]
+   content from that, not from the order you found it in. Leave out what you learned while making
+   it, such as test findings and caveats, unless the reader needs it for that end, and put it where
+   its own reader looks, such as the PR description.[^covey][^minto]
 
 3. **Lead with the point, at every scale.** The document's answer, decision, request or action
    goes in its first sentence or paragraph; each paragraph's point goes in its first sentence. A
@@ -32,23 +38,21 @@ reads as notes; written in the order the reader needs it, it reads as help.
    and provenance last or behind a link.[^pyramid]
 
 5. **Keep how-to, reference and explanation apart.** Steps carry no explanation; link to it
-   instead, so each kind can be found without wading through the others.[^diataxis]
+   instead.[^diataxis]
 
 6. **Say what each section and list is before it starts.** A heading names what its section is
-   for, and a complete sentence introduces each list and says how to use its items. A heading
-   followed by a bare list leaves the reader to work out why they are reading it.[^lists]
+   for, and a complete sentence introduces each list and says how to use its items.[^lists]
 
-7. **Give each paragraph one point.** A second point starts a new paragraph, because a new
-   paragraph is how the reader knows a new point has begun. A brief subject can take a single
-   paragraph.[^strunk]
+7. **Give each paragraph one point.** Start a new paragraph for a second point. A brief subject can
+   take a single paragraph.[^strunk]
 
-8. **Name the contents by what they are to the reader,** not by how they were produced: lessons,
-   not findings; steps, not results. The right name often shows the right order.
+8. **Name the contents by what they are to the reader, not by how they were produced.** Call them
+   lessons, not findings, and steps, not results.
 
 9. **Make it stand on its own.** Write for someone who was not there. Summarize a discussion
-   instead of linking to it, and say what a label coined while working means. Keep findings,
-   dates and sources (a person quoted as evidence is a source), and drop references to the
-   conversation itself.[^git][^cl]
+   instead of linking to it, and say what a label coined while working means. Keep the findings,
+   dates and sources that rule 2 leaves in (a person quoted as evidence is a source), and drop
+   references to the conversation itself.[^git][^cl]
 
 ## Not here
 
