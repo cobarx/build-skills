@@ -54,40 +54,29 @@ behind a goal (name not settled), plus ports of `tdd` and `error-taxonomy`.
 
 ### Claude Code
 
-Install from GitHub, for every project on this machine:
-
 ```bash
 claude plugin marketplace add cobarx/build-skills
 claude plugin install build-skills@build-skills
 ```
 
-Inside a session, `/plugin marketplace add cobarx/build-skills` then
-`/plugin install build-skills@build-skills` does the same, and asks for a scope.
+Inside a session, use `/plugin marketplace add cobarx/build-skills` and
+`/plugin install build-skills@build-skills`.
 
-#### Updating
-
-Auto-update is off by default for marketplaces outside Anthropic's own. Either turn it on
-(`/plugin`, **Marketplaces** tab, select `build-skills`, **Enable auto-update**), or update
-by hand:
-
-```bash
-claude plugin update build-skills@build-skills
-```
-
-`plugin.json` sets a version, so an update arrives when that version changes.
+Auto-update is off by default. Turn it on in `/plugin` (**Marketplaces**, `build-skills`, **Enable
+auto-update**), or update with `claude plugin update build-skills@build-skills`.
 
 #### From a clone
 
-To work on the skills, point the marketplace at your clone instead, so `git pull` is the update:
+To work on the skills, install from your clone, so `git pull` is the update. From the directory
+that holds the clone:
 
 ```bash
 claude plugin marketplace add ./build-skills
 claude plugin install build-skills@build-skills
 ```
 
-Run that from the directory that holds the clone. Edits to an existing skill load in the next
-session; after adding or removing a skill, run `/plugin marketplace update build-skills`.
-To load a clone for one session without installing, use `claude --plugin-dir ./build-skills`.
+After adding or removing a skill, run `/plugin marketplace update build-skills`. To load a clone for
+one session only, run `claude --plugin-dir ./build-skills`.
 
 #### Keeping the writing skills loaded
 
@@ -98,20 +87,16 @@ session.
 
 ### Other agents
 
-OpenAI Codex, GitHub Copilot (CLI, VS Code, JetBrains), Cursor, and Gemini CLI read the same
-[Agent Skills](https://agentskills.io) format, and all four load skills from `~/.agents/skills/`.
-Install there with the GitHub CLI:
+Codex, GitHub Copilot, Cursor and Gemini CLI load [Agent Skills](https://agentskills.io) from
+`~/.agents/skills/`. Install them with the GitHub CLI (`gh skill` is in preview):
 
 ```bash
 gh skill install cobarx/build-skills --all --dir ~/.agents/skills
 ```
 
-Update with `gh skill update --all`. For an agent with its own directory, swap `--dir` for
-`--agent <name> --scope user`; `gh skill install --help` lists the names. `gh skill` is in preview
-in the GitHub CLI.
-
-Without the GitHub CLI, copy each folder under `skills/` into `~/.agents/skills/`, one folder per
-skill, directly under that directory.
+Update with `gh skill update --all`. For an agent with its own directory, use
+`--agent <name> --scope user` instead of `--dir`. Without the GitHub CLI, copy each folder under
+`skills/` into `~/.agents/skills/`.
 
 ## How these are written
 
