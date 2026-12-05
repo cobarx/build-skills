@@ -1,10 +1,18 @@
 {
   "name": "build-skills",
   "description": "Skills for designing and building high-quality software and physical products with AI assistance",
-  "version": "0.29.0",
+  "version": "0.30.0",
   "author": {
     "name": "Hampton Maxwell",
     "email": "me@hamptonmaxwell.com"
   },
-  "license": "CC-BY-4.0 AND Apache-2.0"
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "userConfig": {
+    "keep_writing_skills_loaded": {
+      "type": "boolean",
+      "title": "Keep the writing skills loaded",
+      "description": "Claude Code only. Adds the rules of writing-style and writing-structure to every session, including after /clear, resume and compaction, so every reply and report follows them. Costs about 1,200 tokens of context per session.",
+      "default": false
+    }
+  }
 }
