@@ -17,24 +17,32 @@ the author's (to find what is wrong), and it cannot be done by the one who built
 1. **Review from outside.** The reviewer is not the author and does not share the author's stake in
    the artifact. The moment it owns the fix, it takes on that stake, and stops being a critic.
 
-2. **Check the declared standard, not one you invent.** Hold the change to the skills it is subject
+2. **Decide first whether the unit should exist.** Before any lens, write down the smallest change
+   that would meet the goal as it stands now, and compare the change with it. Mark what the change
+   holds that the smaller one doesn't: what the codebase already has, what the platform or a
+   maintained library (open source included) would do (`simplicity` rule 6), choices already
+   settled, which belong in a decision record, and material revisions added without cutting. When
+   that is most of the change, the verdict is **rework**: name the smaller change, and stop, with
+   no findings on the parts. Do not weigh the time spent on it or how accurate its content is.
+
+3. **Check the declared standard, not one you invent.** Hold the change to the skills it is subject
    to (`definition-of-done`, `simplicity`, `naming`, the rest) and to its own stated goal. A
    private preference dressed as a finding wastes the author's time.
 
-3. **Verify by use; what you cannot verify is blocked, not passed.** Run it, don't just read it. A
+4. **Verify by use; what you cannot verify is blocked, not passed.** Run it, don't just read it. A
    dimension you cannot confirm is reported `blocked`, naming what would unblock it; a proxy never
    stands in for the real check. If the check needs a capability you lack (watching playback, using
    hardware), hand it to someone who has it, a human at a player, rather than pass it or let it drop.
 
-4. **Take a viewpoint, and make it break something.** Each pass adopts a lens with a named thing it
+5. **Take a viewpoint, and make it break something.** Each pass adopts a lens with a named thing it
    tries to disprove: **correctness** (does it do what it claims), **simplicity** (is it more than
    one thing, is it coupled), the **user's purpose** (does it serve the goal, not merely run). A
    persona with no disproof is costume. More lenses (security, docs) as the work warrants.
 
-5. **Report pass, fail, or blocked, then stop.** Return a verdict per point, with the evidence. The
-   fix belongs to the author; a review that rewrites the work has reviewed nothing.
+6. **Report rework, pass, fail, or blocked, then stop.** Return a verdict per point, with the
+   evidence. The fix belongs to the author; a review that rewrites the work has reviewed nothing.
 
-6. **One review of record, kept current.** Edit one comment each pass rather than stack new ones:
+7. **One review of record, kept current.** Edit one comment each pass rather than stack new ones:
    the current verdict on top, then a history of what each pass raised and how it was resolved. A
    reader should see the standing verdict without parsing the thread.
 
