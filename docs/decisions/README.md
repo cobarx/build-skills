@@ -50,3 +50,4 @@ skill. A reversed decision gets a new record, and the old one is marked supersed
 | [0040](0040-definition-of-done-a-decision-ships-with-its-record.md) | `definition-of-done`: a change that carries out a decision ships with its record | Accepted |
 | [0041](0041-writing-style-writing-structure-opt-in-to-keep-them-loaded.md) | `writing-style`, `writing-structure`: Claude Code users can opt in to keeping them loaded | Accepted |
 | [0046](0046-review-decide-first-whether-the-unit-should-exist.md) | `review`: decide first whether the unit should exist | Accepted |
+| [0047](0047-review-every-document-is-read-as-its-reader.md) | `review`: every document in a change is read as its reader | Accepted |
