@@ -9,6 +9,31 @@ and never reused. The title starts with the name of each skill the decision gove
 the foot of a skill (`docs/decisions/*-<skill>-*.md`) finds it; a library-wide decision names no
 skill. A reversed decision gets a new record, and the old one is marked superseded. See 0001.
 
+A record keeps only what a later reader needs to revisit the decision (`decision-log` rule 6). A
+whole record can be this short:
+
+```markdown
+# NNNN. `naming`: test files sit beside the code they test
+
+- **Status:** Accepted
+- **Decided:** 2026-12-05, by the owner · **Recorded:** 2026-12-05 · Claude Opus 5.5
+- **Affects:** `naming`
+
+## Context
+
+Tests lived in a separate `tests/` tree, and a renamed module left its tests behind twice.
+
+## Options
+
+- **A mirrored `tests/` tree.** Rejected: nothing moves a test when its module moves.
+- **`<module>.test.ts` beside the module** (chosen). A rename moves both, and a missing test shows
+  in the directory listing.
+
+## Decision
+
+Each module's tests sit beside it as `<module>.test.ts`.
+```
+
 | # | Decision | Status |
 |---|---|---|
 | [0001](0001-decision-log-durable-context-record-decisions-as-madr.md) | Record decisions as numbered MADR files | Accepted |
@@ -51,3 +76,4 @@ skill. A reversed decision gets a new record, and the old one is marked supersed
 | [0041](0041-writing-style-writing-structure-opt-in-to-keep-them-loaded.md) | `writing-style`, `writing-structure`: Claude Code users can opt in to keeping them loaded | Accepted |
 | [0046](0046-review-decide-first-whether-the-unit-should-exist.md) | `review`: decide first whether the unit should exist | Accepted |
 | [0047](0047-review-every-document-is-read-as-its-reader.md) | `review`: every document in a change is read as its reader | Accepted |
+| [0042](0042-decision-log-keep-only-what-a-later-reader-needs.md) | `decision-log`: a record keeps only what a later reader needs | Accepted |
