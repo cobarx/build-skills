@@ -80,3 +80,4 @@ Each module's tests sit beside it as `<module>.test.ts`.
 | [0049](0049-simplicity-refine-dont-append.md) | `simplicity`: refine, don't append | Accepted |
 | [0050](0050-decision-log-keep-only-what-a-later-reader-needs.md) | `decision-log`: a record keeps only what a later reader needs | Accepted |
 | [0051](0051-writing-structure-leave-out-what-you-learned-making-it.md) | `writing-structure`: leave out what you learned while making it | Accepted |
+| [0052](0052-review-adversarial-review-is-a-mode.md) | `review`: adversarial review is a mode with two passes and a blind critic | Accepted |
