@@ -76,4 +76,4 @@ Each module's tests sit beside it as `<module>.test.ts`.
 | [0041](0041-writing-style-writing-structure-opt-in-to-keep-them-loaded.md) | `writing-style`, `writing-structure`: Claude Code users can opt in to keeping them loaded | Accepted |
 | [0046](0046-review-decide-first-whether-the-unit-should-exist.md) | `review`: decide first whether the unit should exist | Accepted |
 | [0047](0047-review-every-document-is-read-as-its-reader.md) | `review`: every document in a change is read as its reader | Accepted |
-| [0042](0042-decision-log-keep-only-what-a-later-reader-needs.md) | `decision-log`: a record keeps only what a later reader needs | Accepted |
+| [0050](0050-decision-log-keep-only-what-a-later-reader-needs.md) | `decision-log`: a record keeps only what a later reader needs | Accepted |

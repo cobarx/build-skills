@@ -1,4 +1,4 @@
-# 0042. `decision-log`: a record keeps only what a later reader needs
+# 0050. `decision-log`: a record keeps only what a later reader needs
 
 - **Status:** Accepted
 - **Decided:** 2026-12-05, by the owner in build-skills ("We want a decision record not a legal
