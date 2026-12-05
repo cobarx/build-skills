@@ -1,4 +1,4 @@
-# 0043. `writing-structure`: leave out what you learned while making it
+# 0051. `writing-structure`: leave out what you learned while making it
 
 - **Status:** Accepted
 - **Decided:** 2026-12-05, by the owner in build-skills ("yes", to adding it) · **Recorded:**
@@ -9,7 +9,7 @@
 
 On one day an end-of-task report, a decision record and a README section each carried the test
 findings and caveats from making them, and each was cut to what its reader needed. `decision-log`
-rule 6 (0042) covers records; nothing covered other documents.
+rule 6 (0050) covers records; nothing covered other documents.
 
 ## Options
 
