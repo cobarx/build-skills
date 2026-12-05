@@ -9,11 +9,11 @@ metadata: {author: Hampton Maxwell, source: "https://github.com/cobarx/build-ski
 
 A decision is reasoned in the open.
 
-The choice is the least of it. What a later reader needs is why this option and not the others, so
-the record carries the reasoning, and the reasoning happens before the choice, not after it. A
-choice made before it is framed is made in the dark, and a choice among options the decider cannot
-weigh is an overload, not a decision. A record that carries every caveat buries the reason its
-reader came for, and one that is edited loses the history of the reasoning.
+The choice itself matters least. Someone reading the record later wants to know why this option
+won over the others, so write down the reasoning, and do the reasoning before you choose. If you
+choose before laying out the options, you're guessing. If you hand someone options they can't
+compare, you haven't helped them decide. A record full of side notes hides the reason the reader
+came for, and editing an old record erases how the thinking changed.
 
 ## Rules
 
@@ -32,10 +32,9 @@ reader came for, and one that is edited loses the history of the reasoning.
 5. **Supersede, never edit.** Record a decision that changes as a new, dated entry that supersedes
    the old, and leave the old one in place.
 
-6. **Keep only what a later reader needs to revisit the decision.** Write the problem in a sentence
-   or two, each rejected option with the one reason that decided against it, and the choice. Cut
-   any line that would not change that reader's call: put how-to in the README, findings in the PR
-   description, and the story in an essay.
+6. **Keep only what a later reader needs to revisit the decision.** Write the problem, each option
+   with the reason it won or lost, the facts those reasons rest on, and the choice. Cut anything
+   that bears on no option, such as how-to, test notes and how the decision was reached.
 
 ## Not here
 
