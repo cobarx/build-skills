@@ -77,4 +77,5 @@ Each module's tests sit beside it as `<module>.test.ts`.
 | [0046](0046-review-decide-first-whether-the-unit-should-exist.md) | `review`: decide first whether the unit should exist | Accepted |
 | [0047](0047-review-every-document-is-read-as-its-reader.md) | `review`: every document in a change is read as its reader | Accepted |
 | [0048](0048-review-a-report-opens-with-its-conclusions.md) | `review`: a report opens with its verdict and at most three conclusions | Accepted |
+| [0049](0049-simplicity-refine-dont-append.md) | `simplicity`: refine, don't append | Accepted |
 | [0050](0050-decision-log-keep-only-what-a-later-reader-needs.md) | `decision-log`: a record keeps only what a later reader needs | Accepted |

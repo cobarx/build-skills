@@ -45,6 +45,10 @@ A change is anything handed to a reader. A diff, a PR description, a review comm
    Working notes are not the target. A scratchpad costs nobody but its author, and thinking in
    writing is not the same as shipping prose. The target is output presented as finished.
 
+9. **Refine, don't append.** When new information changes a unit (an answer, a finding, a changed
+   requirement), rewrite the unit as if you had known it from the start: cut what it made obsolete,
+   and move a settled choice to its decision record. A revision that only adds has failed this.
+
 ## Thresholds
 
 Complexity essential to the problem must be paid for; complexity introduced by the solution is
