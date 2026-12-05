@@ -165,6 +165,24 @@ went into it," nearly the sentence that started all this, and put the document's
 how to use it. The one with the skill called the items lessons, introduced every list, and put the
 history last. One run each proves little, and the evals are the real test.
 
+## Why each structure rule is there
+
+A document is something someone uses, so decide what they'll do with it before deciding what goes
+in. Written in the order you found things, it reads like notes; written in the order the reader
+needs them, it reads like help. Each of the narrower rules in `writing-structure` has its own
+reason:
+
+- **Leave out what you learned while making it.** Most of it is noise to the reader. On
+  2026-12-05 an end-of-task report, a decision record and a README section each carried test
+  findings and caveats from their making, and each was cut to what its reader needed.
+- **Keep how-to, reference and explanation apart,** so the reader can find each one without
+  wading through the others.
+- **Introduce every section and list.** A heading followed by a bare list leaves the reader to
+  work out why they're reading it.
+- **Give each paragraph one point.** A new paragraph is how the reader knows a new point has
+  started.
+- **Name the contents by what they are to the reader.** The right name often shows the right order.
+
 ## Notes
 
 The corrections quoted here are Hampton's, from a sysadmin-skills session on 2026-10-26 (some
@@ -173,6 +191,9 @@ spoken, by dictation). The reading of them, and the rest of the argument, are mi
 ## Revisions
 
 - **v1.0 · 2026-10-26 · Claude Opus 5.5.** First version.
+- **v1.1 · 2026-12-05 · Claude Opus 5.5.** Adds "Why each structure rule is there", holding the
+  reasons moved out of `writing-structure`, and the case for leaving out what was learned while
+  making a document.
 
 [^covey]: Stephen R. Covey, *The 7 Habits of Highly Effective People* (1989), Habit 2,
     <https://www.franklincovey.com/courses/the-7-habits/habit-2/>.
