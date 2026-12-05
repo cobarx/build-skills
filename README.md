@@ -89,6 +89,13 @@ Run that from the directory that holds the clone. Edits to an existing skill loa
 session; after adding or removing a skill, run `/plugin marketplace update build-skills`.
 To load a clone for one session without installing, use `claude --plugin-dir ./build-skills`.
 
+#### Keeping the writing skills loaded
+
+To keep the rules of `writing-style` and `writing-structure` in context for every session, including
+after `/clear` and compaction, turn on **Keep the writing skills loaded** in `/config` or with
+`/plugin configure build-skills@build-skills`. It's off by default and costs about 1,200 tokens per
+session.
+
 ### Other agents
 
 OpenAI Codex, GitHub Copilot (CLI, VS Code, JetBrains), Cursor, and Gemini CLI read the same
