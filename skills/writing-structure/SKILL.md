@@ -9,14 +9,6 @@ metadata: {author: Hampton Maxwell, source: "https://github.com/cobarx/build-ski
 
 Order a document so its reader gets what they need first.
 
-A document is an output, and its reader is its user. Decide what they will do with it before
-deciding what goes in it, and the order follows. Written in the order the material was found, it
-reads as notes; written in the order the reader needs it, it reads as help. What the author learned
-while making it is mostly noise to that reader. Kept apart, each kind of content can be found
-without wading through the others; a heading followed by a bare list leaves the reader to work out
-why they are reading it; a new paragraph is how the reader knows a new point has begun; and the
-right name for the contents often shows the right order.
-
 ## Rules
 
 1. **The project's own guidance comes first.** Follow the style guide, contributing guide or
