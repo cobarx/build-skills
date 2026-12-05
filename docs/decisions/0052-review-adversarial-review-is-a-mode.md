@@ -47,17 +47,8 @@ contract, makes a one-way-door decision, or touches security-sensitive code. It 
 typos, formatting, renames, mechanical refactors, and docs-only edits. The rule and the procedure
 are in `skills/review/SKILL.md` and `skills/review/references/adversarial-review.md`.
 
-## Consequences
-
-- `review` gains a rule and a reference. The library version moves by a minor bump, since the
-  change adds a rule without changing how the skill loads.
-- The runtime test of the new mode is pending. The owner asked for the implementation before the
-  test run, so this PR is the first candidate. `skill-review` rules 2 to 5 need runs with and
-  without the skill; the owner plans to run it before the PR merges. Until then, the change's
-  behavioral claim is unproven.
-- If the mode produces mostly preferences or false positives, narrow the triggers or drop it. A
-  critic that cannot see enough context is the first thing to fix, not the last.
-- 0007 stays accepted. This record extends it; it does not supersede it.
+Revisit it if the mode produces mostly preferences or false positives: narrow the triggers, or drop
+the mode. A critic that cannot see enough context is the first thing to fix.
 
 [^redteam]: GDI Consulting, "Red Team Reviews – Part I",
     <https://www.gdicwins.com/proposalwriting/red-team-reviews-part-1/>.

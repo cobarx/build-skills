@@ -43,6 +43,9 @@ After the build, and before the author's self-review is shared, give the critic 
 Do not give the critic the author's summary, plan narrative, or self-review. The critic writes
 findings before reading them.
 
+Run the gate in `review` rule 2 first. A rework verdict ends the pass, and the lenses below run only
+on a unit that should exist. Read any document in the change under rule 6.
+
 For each lens, name what it tries to disprove, then try it. Use correctness, simplicity, and the
 user's purpose by default. Add the others only when the change touches them.
 
@@ -64,10 +67,13 @@ without one is a preference, not a finding.
 A check the critic cannot run is `blocked`. The review names what would unblock it. Do not pass a
 blocked check.
 
+A unit that fails the gate is `rework`. The review names the smaller change and gives no findings on
+the parts.
+
 ## The review of record
 
-Keep one comment and edit it each pass. Put the verdict first, then the findings, then the attempted
-disproofs.
+Keep one comment and edit it each pass. Put the verdict and at most three conclusions that decide
+it first (`review` rule 7), then the findings, then the attempted disproofs.
 
 ```markdown
 ## Adversarial review
@@ -75,6 +81,11 @@ disproofs.
 Artifact: <commit or PR>
 Goal: <link>
 Standards: <skills>
+
+**Verdict: <rework|pass|fail|blocked>.**
+
+1. <conclusion: what the author must do>
+2. <at most three>
 
 | Lens | Verdict | Evidence |
 |---|---|---|
