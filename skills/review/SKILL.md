@@ -43,8 +43,10 @@ the author's (to find what is wrong), and it cannot be done by the one who built
    description to `writing-structure` and `writing-style`, whatever else it is reviewed for. Try to
    disprove that a reader who stops after its opening has its point.
 
-7. **Report rework, pass, fail, or blocked, then stop.** Return a verdict per point, with the
-   evidence. The fix belongs to the author; a review that rewrites the work has reviewed nothing.
+7. **Report rework, pass, fail, or blocked, then stop.** Open with the verdict and at most three
+   conclusions that decide it, each saying what the author must do. Give each point's verdict and
+   evidence after them or inline at the point, never in their place. The fix belongs to the author;
+   a review that rewrites the work has reviewed nothing.
 
 8. **One review of record, kept current.** Edit one comment each pass rather than stack new ones:
    the current verdict on top, then a history of what each pass raised and how it was resolved. A
