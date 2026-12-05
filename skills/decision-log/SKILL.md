@@ -26,9 +26,9 @@ A decision is reasoned in the open.
 5. **Supersede, never edit.** Record a decision that changes as a new, dated entry that supersedes
    the old, and leave the old one in place.
 
-6. **Keep only what a later reader needs to revisit the decision.** Write the problem, each option
-   with the reason it won or lost, the facts those reasons rest on, and the choice. Cut anything
-   that bears on no option, such as how-to, test notes and how the decision was reached.
+6. **Keep only what a later reader needs to audit or revisit the decision.** Write the problem, the
+   choice, each option with the reason it won or lost, and the facts those reasons rest on. Cut
+   anything that bears on no option, such as how-to, test notes and how the decision was reached.
 
 ## Not here
 

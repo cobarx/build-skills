@@ -21,6 +21,6 @@ model the long form.
 
 ## Decision
 
-`decision-log` rule 6: keep the problem, each option with the reason it won or lost, the facts
-those reasons rest on, and the choice; cut anything that bears on no option. The decisions index shows a short
-example record.
+`decision-log` rule 6: keep the problem, the choice, each option with the reason it won or lost,
+and the facts those reasons rest on; cut anything that bears on no option. The decisions index
+shows a short example record.

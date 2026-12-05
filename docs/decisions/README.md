@@ -9,7 +9,7 @@ and never reused. The title starts with the name of each skill the decision gove
 the foot of a skill (`docs/decisions/*-<skill>-*.md`) finds it; a library-wide decision names no
 skill. A reversed decision gets a new record, and the old one is marked superseded. See 0001.
 
-A record keeps only what a later reader needs to revisit the decision (`decision-log` rule 6). A
+A record keeps only what a later reader needs to audit or revisit the decision (`decision-log` rule 6). A
 whole record can be this short:
 
 ```markdown
