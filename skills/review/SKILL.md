@@ -18,10 +18,11 @@ the author's (to find what is wrong), and it cannot be done by the one who built
    the artifact. The moment it owns the fix, it takes on that stake, and stops being a critic.
 
 2. **Decide first whether the unit is ready for review.** The author hands over a completed unit.
-   When the change names an open question, a claim it hasn't shown, or something it hasn't run
-   that the author could run now, the verdict is **not ready**: list each open item with what
-   would close it, and stop. List defects already seen so they aren't lost, but look for no more.
-   An item that waits on a later unit, and says so, does not block.
+   When the change itself says something is open (a question, a claim not yet shown, a step not
+   yet run) that the author could close now, the verdict is **not ready**: list each open item
+   with what would close it, and stop. List defects already seen so they aren't lost, but look for
+   no more. An item that waits on a later unit, and says so, does not block. A gap you find
+   yourself is a finding under the lenses, not a reason for this verdict.
 
 3. **Then decide whether the unit should exist.** Before any lens, write down the smallest change
    that would meet the goal as it stands now, and compare the change with it. Mark what the change

@@ -24,7 +24,9 @@ The verdicts had no word for a unit that wasn't finished.
 - **Gate first: a unit with open questions the author could close now is not ready** (chosen). The
   reviewer lists the open items and stops, as the rework gate (0046) does. Defects already seen
   are listed so they aren't lost. An item that waits on a later unit, and says so, doesn't block,
-  since no one can close it yet.
+  since no one can close it yet. The gate is on what the change itself says is open, not on gaps
+  the reviewer finds: in a trial run, a wording that also covered "a claim it hasn't shown" let
+  the reviewer turn its own findings into "not ready" on a change that left nothing open.
 
 ## Decision
 
