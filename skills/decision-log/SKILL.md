@@ -9,12 +9,6 @@ metadata: {author: Hampton Maxwell, source: "https://github.com/cobarx/build-ski
 
 A decision is reasoned in the open.
 
-The choice itself matters least. Someone reading the record later wants to know why this option
-won over the others, so write down the reasoning, and do the reasoning before you choose. If you
-choose before laying out the options, you're guessing. If you hand someone options they can't
-compare, you haven't helped them decide. A record full of side notes hides the reason the reader
-came for, and editing an old record erases how the thinking changed.
-
 ## Rules
 
 1. **Frame it before you make it.** Establish the criteria (from `spec`), the real options, and the
