@@ -91,23 +91,10 @@ To load a clone for one session without installing, use `claude --plugin-dir ./b
 
 #### Keeping the writing skills loaded
 
-To have the rules of `writing-style` and `writing-structure` in context in every session, turn
-on the plugin option **Keep the writing skills loaded**. It's off by default. Set it in the
-`/config` panel, or run `/plugin configure build-skills@build-skills` inside a session. From the
-shell, run:
-
-```bash
-echo '{"keep_writing_skills_loaded": "true"}' |
-  claude plugin configure build-skills@build-skills --values-stdin
-```
-
-Claude Code then adds both skills' purpose and rules to every new session, and again after
-`/clear`, a resume or compaction, so every reply and report follows them without anyone loading the
-skills. It costs about 1,200 tokens of context per session. The option exists only in Claude Code.
-A clone loaded with `--plugin-dir` reads the option under the ID `build-skills@inline`, not
-`build-skills@build-skills`. Decision
-[0041](docs/decisions/0041-writing-style-writing-structure-opt-in-to-keep-them-loaded.md) says why
-it is opt-in.
+To keep the rules of `writing-style` and `writing-structure` in context for every session, including
+after `/clear` and compaction, turn on **Keep the writing skills loaded** in `/config` or with
+`/plugin configure build-skills@build-skills`. It's off by default and costs about 1,200 tokens per
+session.
 
 ### Other agents
 
