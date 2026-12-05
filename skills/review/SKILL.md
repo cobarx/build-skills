@@ -37,12 +37,16 @@ the author's (to find what is wrong), and it cannot be done by the one who built
 5. **Take a viewpoint, and make it break something.** Each pass adopts a lens with a named thing it
    tries to disprove: **correctness** (does it do what it claims), **simplicity** (is it more than
    one thing, is it coupled), the **user's purpose** (does it serve the goal, not merely run). A
-   persona with no disproof is costume. More lenses (security, docs) as the work warrants.
+   persona with no disproof is costume. More lenses (security) as the work warrants.
 
-6. **Report rework, pass, fail, or blocked, then stop.** Return a verdict per point, with the
+6. **Read every document in the change as the person it is for.** Hold a doc, a report or a PR
+   description to `writing-structure` and `writing-style`, whatever else it is reviewed for. Try to
+   disprove that a reader who stops after its opening has its point.
+
+7. **Report rework, pass, fail, or blocked, then stop.** Return a verdict per point, with the
    evidence. The fix belongs to the author; a review that rewrites the work has reviewed nothing.
 
-7. **One review of record, kept current.** Edit one comment each pass rather than stack new ones:
+8. **One review of record, kept current.** Edit one comment each pass rather than stack new ones:
    the current verdict on top, then a history of what each pass raised and how it was resolved. A
    reader should see the standing verdict without parsing the thread.
 
