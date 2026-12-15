@@ -54,6 +54,10 @@ it, so a choice can be weighed instead of picked.
     whole spec and still miss the point, it has a hole; if a line could be cut and nothing would
     be gotten wrong, it is over-specced.
 
+11. **Write a spec kept in files in the project's spec format, or in OpenSpec's if it has none.**
+    Follow [references/openspec.md](references/openspec.md) for OpenSpec's layout and grammar, and
+    edit the spec in the same pull request as the change it describes.
+
 ## Not here
 
 Registering the terms a spec uses (the vocabulary chain, industry to code) is `glossary`
