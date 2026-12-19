@@ -81,3 +81,4 @@ Each module's tests sit beside it as `<module>.test.ts`.
 | [0050](0050-decision-log-keep-only-what-a-later-reader-needs.md) | `decision-log`: a record keeps only what a later reader needs | Accepted |
 | [0051](0051-writing-structure-leave-out-what-you-learned-making-it.md) | `writing-structure`: leave out what you learned while making it | Accepted |
 | [0054](0054-spec-openspec-format-for-spec-files.md) | `spec`: a spec kept in files uses OpenSpec's format, unless the project has its own | Accepted |
+| [0055](0055-data-modeling-a-fact-with-more-than-two-answers-is-an-enum.md) | `data-modeling`: a fact with more than two answers is an enum | Accepted |
