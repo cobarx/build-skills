@@ -29,6 +29,7 @@ Deming.
 | [naming](skills/naming/SKILL.md) | A name tells the truth about the thing it names. |
 | [format](skills/format/SKILL.md) | Remove formatting from human judgment. |
 | [contracts](skills/contracts/SKILL.md) | Units meet only at explicit contracts, never internals. |
+| [data-modeling](skills/data-modeling/SKILL.md) | Shape data so it states only what is true. |
 | [fixtures](skills/fixtures/SKILL.md) | Test data comes from the real world, or says that it does not. |
 | [skill-versioning](skills/skill-versioning/SKILL.md) | Version the skill library by how its skills changed. |
 | [parallel-work](skills/parallel-work/SKILL.md) | Isolate every unit of work at the lowest level that prevents it from colliding with another. |
